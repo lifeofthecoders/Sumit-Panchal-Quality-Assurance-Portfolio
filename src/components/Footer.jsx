@@ -24,7 +24,7 @@ export default function Footer() {
         <div className="footer-connect">
           <p className="footer-kicker">CONNECT WITH ME</p>
           <a className="footer-email" href={`mailto:${profile.email}`}>{profile.email}</a>
-          <a className="footer-phone" href={`tel:${phoneDigits}`}><Phone size={13} /> {profile.phone}</a>
+          {/* <a className="footer-phone" href={`tel:${phoneDigits}`}><Phone size={13} /> {profile.phone}</a> */}
           <div className="footer-socials">
             <a href={profile.links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn"><Linkedin /></a>
             <a href={profile.links.github} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><Github /></a>

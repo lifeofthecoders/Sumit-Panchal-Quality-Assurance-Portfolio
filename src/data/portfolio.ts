@@ -20,9 +20,9 @@ export const profile = {
   aboutIntro: 'Results-driven Senior Quality Analyst | Manual QA Engineer with 5+ years of experience ensuring the quality, reliability, and usability of mobile and web applications. Skilled in Functional, Regression, Smoke, Sanity, Exploratory, Black-Box, and Risk-Based Testing, with expertise in Requirement Analysis, Test Case Design, Test Execution, and Defect Lifecycle Management. Strong understanding of SDLC, STLC, and Agile methodologies, with proven experience collaborating with developers, project managers, and cross-functional teams to identify defects, mitigate risks, and support successful software releases. Focused on delivering high-quality products through structured testing, analytical problem-solving, and continuous quality improvement.',
   location: 'Ahmedabad, Gujarat, India',
   email: 'sumitpanchal5225@gmail.com',
-  phone: '+91 98998 99899',
+  phone: '+91 73599 14454',
   links: {
-    linkedin: 'https://www.linkedin.com/in/sumit-panchal-b790a8236/',
+    linkedin: 'https://www.linkedin.com/in/sumit-panchal/',
     github: 'https://github.com/lifeofthecoders',
   },
   resumePdf: asset('resume/Sumit_Panchal_Resume.pdf'),
@@ -39,7 +39,7 @@ export const education = [
     school: 'Silver Oak University',
     place: 'Ahmedabad, Gujarat',
     degree: 'Bachelor of Engineering - Electronics & Communication Engineering',
-    period: '2014 - 2018',
+    period: '2014 - 2017',
     score: 'CGPA 7.48',
   },
   {
@@ -58,12 +58,39 @@ export const experience = [
     place: 'Manual QA · Web & Mobile Applications',
     period: 'June 2021 - Present',
     points: [
-      'Tested web and mobile application functionality, usability, and cross-platform compatibility.',
-      'Created and maintained test plans, test cases, test scenarios, and test data based on requirement analysis.',
-      'Clarified requirements and translated business expectations into practical validation coverage.',
-      'Tracked and documented defects in Jira, including clear reproduction steps, severity, priority, and verification notes.',
-      'Maintained test documentation, test data, and traceability using Microsoft Excel.',
-      'Performed risk-based testing, retesting, regression testing, and release-focused validation.',
+      'Tested web and mobile applications across multiple platforms, validating functionality, usability, and compatibility.',
+      'Created and executed test plans, test cases, and test scenarios to verify expected behavior and business requirements.',
+      'Collaborated with cross-functional teams to clarify requirements, report defects, and provide actionable feedback for product improvement.',
+      'Used Jira for defect tracking and Excel for test documentation, test data organization, and traceability.',
+      'Investigated reported issues, prioritized testing by risk, and performed retesting and regression testing after fixes.',
+    ],
+  },
+  {
+    company: 'Niharika Softweb Solutions Pvt. Ltd.',
+    role: 'Application Support Engineer',
+    place: 'Application Support · Government-related Website Project · New Sachivalaya, Gandhinagar',
+    period: 'December 2018 - December 2020',
+    points: [
+      'Managed website content and online data for a government-related project, including entering, updating, and maintaining website information.',
+      'Provided application support to users at New Sachivalaya, Gandhinagar, helping maintain day-to-day website and data operations.',
+      'Assisted users with maintaining and updating online records and resolving routine data-related issues.',
+      'Uploaded website data and checked entries for completeness and accuracy before and after updates.',
+    ],
+  },
+];
+
+export const qaTraining = [
+  {
+    company: 'Makein Technologies',
+    role: 'QA Trainee',
+    place: 'Manual & Automation Testing · Ahmedabad, Gujarat',
+    period: 'January 2021 - May 2021 · 5 months',
+    points: [
+      'Completed practical QA training in manual software testing and automation testing using Selenium IDE and Selenium WebDriver with TestNG.',
+      'Prepared test cases and bug reports for live websites as part of manual and automation testing activities.',
+      'Participated in functional, integration, system, regression, black-box, and usability testing of live websites.',
+      'Prepared manual test cases in Excel and documented bugs in Word and Excel.',
+      'Worked with Mantis, Redmine, Trello, and BrowserStack for defect tracking, collaboration, and cross-browser testing.',
     ],
   },
 ];
@@ -364,27 +391,27 @@ export const achievements: Achievement[] = [
 
 export type Certification = { issuer: string; name: string; link: string; alternateLink?: string; date: string; category: string };
 export const certifications: Certification[] = [
-  { issuer: "LearnTube.ai", name: "Quality Analyst Assessment Certificate", date: "October 23, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-quality-analyst-assessment-certificate.webp') },
-  { issuer: "LearnTube.ai", name: "Automation Testing Assessment Certificate", date: "October 29, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-automation-testing-sumit-certificate.webp') },
+  { issuer: "LearnTube.ai", name: "Quality Analyst Assessment Certificate", date: "October 23, 2026", category: "MANUAL QA", link: asset('certificates/sumit-panchal-quality-analyst-assessment-certificate.webp') },
+  { issuer: "LearnTube.ai", name: "Automation Testing Assessment Certificate", date: "October 29, 2026", category: "AUTOMATION QA", link: asset('certificates/sumit-panchal-automation-testing-sumit-certificate.webp') },
   { issuer: "LearnTube.ai", name: "API Integration", date: "October 23, 2026", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-api-integration-certificate-of-completion.webp') },
-  { issuer: "LearnTube.ai", name: "Component Testing", date: "October 23, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-component-testing-certificate.webp') },
+  { issuer: "LearnTube.ai", name: "Component Testing", date: "October 23, 2026", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-component-testing-certificate.webp') },
   { issuer: "LearnTube.ai", name: "Frontend Debugging", date: "October 23, 2026", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-frontend-debugging-certificate.webp') },
-  { issuer: "ISTQB / iSQI", name: "ISTQB Certified Tester – Testing with Generative AI (v1.1)", date: "October 08, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-istqb-generative-ai-certificate.webp') },
-  { issuer: "ISTQB • Indian Testing Board", name: "ISTQB Automation Test Engineer", date: "October 1, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-certificate-of-profession-istqb-automation-test-engineer.webp') },
-  { issuer: "ISTQB • Indian Testing Board", name: "ISTQB CTFL Certificate of Profession", date: "September 1, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-istqb-ctfl-certificate-of-profession.webp') },
-  { issuer: "ISTQB • Indian Testing Board", name: "Foundation Level Certificate in Software Testing", date: "August 1, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-certificate-of-foundation-level-of-software-testing-profession.webp') },
-  { issuer: "ISTQB • Sri Lanka Software Testing Board", name: "ISTQB Certified Tester – Foundation Level (Core)", date: "October 21, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-istqb-foundation-level-certificate.webp') },
-  { issuer: "ISTQB • Sri Lanka Software Testing Board", name: "ISTQB Certified Tester – Foundation Level Agile Tester", date: "October 15, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-istqb-foundation-level-agile-tester-certificate.webp') },
-  { issuer: "LinkedIn Learning", name: "Software Testing: Exploratory Testing", date: "August 22, 2020", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-linkedin-learning-certificate-of-completion.webp') },
-  { issuer: "Deloitte • Forage", name: "Quality Assurance Job Simulation", date: "July 22, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-deloitte-quality-assurance-certificate.webp') },
-  { issuer: "Tata • Forage", name: "Quality Assurance Job Simulation", date: "July 17, 2026", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-tata-forage-certificate-of-completion.webp') },
-  { issuer: "LearnTube.ai", name: "Business Analyst Assessment Certificate", date: "February 13, 2025", category: "QUALITY ASSURANCE", link: asset('certificates/sumit-panchal-business-analyst-assessment-certificate.webp') },
+  { issuer: "ISTQB / iSQI", name: "ISTQB Certified Tester – Testing with Generative AI (v1.1)", date: "October 08, 2026", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-istqb-generative-ai-certificate.webp') },
+  { issuer: "ISTQB • Indian Testing Board", name: "ISTQB Automation Test Engineer", date: "October 1, 2026", category: "AUTOMATION QA", link: asset('certificates/sumit-panchal-certificate-of-profession-istqb-automation-test-engineer.webp') },
+  { issuer: "ISTQB • Indian Testing Board", name: "ISTQB CTFL Certificate of Profession", date: "September 1, 2026", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-istqb-ctfl-certificate-of-profession.webp') },
+  { issuer: "ISTQB • Indian Testing Board", name: "Foundation Level Certificate in Software Testing", date: "August 1, 2026", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-certificate-of-foundation-level-of-software-testing-profession.webp') },
+  { issuer: "ISTQB • Sri Lanka Software Testing Board", name: "ISTQB Certified Tester – Foundation Level (Core)", date: "October 21, 2026", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-istqb-foundation-level-certificate.webp') },
+  { issuer: "ISTQB • Sri Lanka Software Testing Board", name: "ISTQB Certified Tester – Foundation Level Agile Tester", date: "October 15, 2026", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-istqb-foundation-level-agile-tester-certificate.webp') },
+  { issuer: "LinkedIn Learning", name: "Software Testing: Exploratory Testing", date: "August 22, 2020", category: "MANUAL QA", link: asset('certificates/sumit-panchal-linkedin-learning-exploratory-testing-certificate.webp') },
+  { issuer: "Deloitte • Forage", name: "Quality Assurance Job Simulation", date: "July 22, 2026", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-deloitte-quality-assurance-certificate.webp') },
+  { issuer: "Tata • Forage", name: "Quality Assurance Job Simulation", date: "July 17, 2026", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-tata-forage-certificate-of-completion.webp') },
+  { issuer: "LearnTube.ai", name: "Business Analyst Assessment Certificate", date: "February 13, 2025", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-business-analyst-assessment-certificate.webp') },
   { issuer: "Microsoft", name: "GitHub Foundations", date: "October 21, 2026", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-microsoft-github-foundations-certificate.webp') },
   { issuer: "Oracle University", name: "Oracle Certified Foundations Associate – Java", date: "May 8, 2025", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-oracle-certified-foundations-associate-certificate.webp') },
   { issuer: "Oracle University", name: "Oracle Data Platform 2025 Certified Foundations Associate", date: "September 29, 2025", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-oracle-foundations-associate-oracle-dataplatform-certificate.webp') },
   { issuer: "LinkedIn Learning", name: "React Essential Training", date: "October 11, 2025", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-react-essential-training-certificate.webp') },
   { issuer: "LinkedIn Learning", name: "Learning Python", date: "October 11, 2025", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-linkedin-learning-python-certificates.webp') },
-  { issuer: "LinkedIn Learning", name: "Processing Text with Python Essential Training", date: "October 11, 2025", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-linkedin-learning-python-essential-certificate.webp'), alternateLink: asset('certificates/sumit-panchal-linkedin-learning-python-certificate.webp') },
+  { issuer: "LinkedIn Learning", name: "Processing Text with Python Essential Training", date: "October 11, 2025", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-linkedin-learning-python-essential-certificate.webp'), alternateLink: asset('certificates/sumit-panchal-linkedin-learning-python-certificates.webp') },
   { issuer: "Cisco Networking Academy • JS Institute", name: "Introduction to Data Science", date: "February 21, 2025", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-cisco-networking-academy-certificate.webp') },
   { issuer: "Cisco Networking Academy • Silver Oak University", name: "JavaScript Essentials 1", date: "August 23, 2017", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-javascript-essentials-certificate-1.webp') },
   { issuer: "Cisco Networking Academy • Silver Oak University", name: "JavaScript Essentials 2", date: "August 23, 2017", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-javascript-essentials-certificate-2.webp') },
@@ -395,7 +422,43 @@ export const certifications: Certification[] = [
   { issuer: "LinkedIn Learning", name: "SQL Essential Training", date: "November 10, 2026", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-linkedIn-learning-sql-essential-training-certificate.webp') },
   { issuer: "HackerRank", name: "Software Engineer Certification", date: "November 15, 2026", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-software_engineer certificate.webp') },
   { issuer: "Claude Academy", name: "AI Fluency: Framework and Foundations", date: "November 16, 2026", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-ai-fluency-framework-foundations-course-completion-badge.webp') },
+  { issuer: "BlazeMeter", name: "Blazemeter Apache Jmeter Completion Certificate", date: "See certificate", category: "AUTOMATION QA", link: asset('certificates/sumit-panchal-blazemeter-apache-jmeter-completion-certificate.webp') },
+  { issuer: "Professional Development", name: "Business Analysis Basics Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-business-analysis-basics-certificate.webp') },
+  { issuer: "ISTQB", name: "Certificate Of Profession ISTQB Artificial Intelligence Testing", date: "See certificate", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-certificate-of-profession-istqb-artificial-intelligence-testing.webp') },
+  { issuer: "Professional Development", name: "Collaborative Problem Solving Course Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-collaborative-problem-solving-course-certificate.webp') },
+  { issuer: "Generative AI", name: "Generative Ai For Beginners Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-generative-ai-for-beginners-certificate.webp') },
+  { issuer: "Google", name: "Google Ai Essentials Certificate Layout", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-google-ai-essentials-certificate-layout.webp') },
+  { issuer: "Generative AI", name: "ISTQB Certificate Of Generative Ai Testing", date: "See certificate", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-istqb-certificate-of-generative-ai-testing.webp') },
+  { issuer: "LinkedIn Learning", name: "Linkedin Learning Agile Testing Certificate", date: "See certificate", category: "MANUAL QA", link: asset('certificates/sumit-panchal-linkedin-learning-agile-testing-certificate.webp') },
+  { issuer: "LinkedIn Learning", name: "Linkedin Learning Evolution Of Thoughtful Online Search Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-linkedin-learning-evolution-of-thoughtful-online-search-certificate.webp') },
+  { issuer: "Microsoft", name: "Linkedin Learning Microsoft Copilot Productivity Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-linkedin-learning-microsoft-copilot-productivity-certificate.webp') },
+  { issuer: "LinkedIn Learning", name: "Linkedin Learning Productivity With Ai Tools Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-linkedin-learning-productivity-with-ai-tools-certificate.webp') },
+  { issuer: "Generative AI", name: "Linkedin Learning Prompt Engineering Generative Ai Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-linkedin-learning-prompt-engineering-generative-ai-certificate.webp') },
+  { issuer: "LinkedIn Learning", name: "Linkedin Learning Software Testing Tools Certificate", date: "See certificate", category: "MANUAL QA", link: asset('certificates/sumit-panchal-linkedin-learning-software-testing-tools-certificate.webp') },
+  { issuer: "LLM", name: "Llm Prompting With Gemini Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-llm-prompting-with-gemini-certificate.webp') },
+  { issuer: "Microsoft", name: "Microsoft Copilot Studio Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-microsoft-copilot-studio-certificate.webp') },
+  { issuer: "Microsoft", name: "Microsoft Coursera Course Certificate", date: "See certificate", category: "TECHNICAL SKILLS", link: asset('certificates/sumit-panchal-microsoft-coursera-course-certificate.webp') },
+  { issuer: "Test Automation University", name: "Test Automation University Advanced Playwright Certificate", date: "See certificate", category: "AUTOMATION QA", link: asset('certificates/sumit-panchal-test-automation-university-advanced-playwright-certificate.webp') },
+  { issuer: "Test Automation University", name: "Test Automation University Introduction Playwright Certificate", date: "See certificate", category: "AUTOMATION QA", link: asset('certificates/sumit-panchal-test-automation-university-introduction-playwright-certificate.webp') },
+  { issuer: "Udemy", name: "Udemy Manual Testing Certificate", date: "See certificate", category: "MANUAL QA", link: asset('certificates/sumit-panchal-udemy-manual-testing-certificate.webp') },
+  { issuer: "Udemy", name: "Udemy Selenium Python Completion Certificate", date: "See certificate", category: "AUTOMATION QA", link: asset('certificates/sumit-panchal-udemy-selenium-python-completion-certificate.webp') },
+  { issuer: "Udemy", name: "Udemy Style Software Testing Certificate", date: "See certificate", category: "SOFTWARE TESTING", link: asset('certificates/sumit-panchal-udemy-style-software-testing-certificate.webp') },
 ];
+
+
+export const certificationCategoryOrder = [
+  'MANUAL QA',
+  'AUTOMATION QA',
+  'SOFTWARE TESTING',
+  'TECHNICAL SKILLS',
+  'ACHIEVEMENTS',
+] as const;
+
+export const orderedCertifications = [...certifications].sort((a, b) => {
+  const categoryDifference = certificationCategoryOrder.indexOf(a.category as typeof certificationCategoryOrder[number])
+    - certificationCategoryOrder.indexOf(b.category as typeof certificationCategoryOrder[number]);
+  return categoryDifference;
+});
 
 export type Skill = { name: string; mono: string; note?: string };
 export type SkillCategory = { id: string; title: string; subtitle: string; skills: Skill[] };

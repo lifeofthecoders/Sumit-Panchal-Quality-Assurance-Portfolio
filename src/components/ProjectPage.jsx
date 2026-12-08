@@ -43,7 +43,7 @@ export default function ProjectPage({ project, onBack }) {
 
   return (
     <main className="project-page" onTouchStart={(event) => { const t=event.touches[0]; touchStart.current={x:t.clientX,y:t.clientY}; }} onTouchEnd={(event) => { if(!touchStart.current)return; const t=event.changedTouches[0]; const dx=t.clientX-touchStart.current.x; const dy=t.clientY-touchStart.current.y; if(Math.abs(dx)>110 && Math.abs(dx)>Math.abs(dy)*1.5) onBack(); touchStart.current=null; }}>
-      <header className="project-page-banner">
+      <header className="project-page-banner" style={{ "--project-banner-image": `url("${project.bannerImage}")` }}>
         <img src={project.bannerImage} alt={`${project.title} full project banner`} />
         <button className="project-page-back" type="button" onClick={onBack}><ArrowLeft size={15}/> BACK</button>
         <button className="project-image-open project-banner-open" type="button" aria-label="Open full-size project banner in a new tab" onClick={() => openImage(project.bannerImage)}><ArrowUpRight size={20}/></button>

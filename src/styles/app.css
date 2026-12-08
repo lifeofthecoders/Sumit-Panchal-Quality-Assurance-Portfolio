@@ -796,3 +796,269 @@ html[data-motion="off"] .boot-loading {
     will-change: auto;
   }
 }
+
+
+/* Portfolio refinement: show every project banner pixel without cropping. */
+.project-page-banner{
+  height:auto;
+  aspect-ratio:auto;
+  min-height:0;
+  max-height:none;
+  overflow:hidden;
+  background:#090909;
+}
+.project-page-banner>img{
+  position:relative;
+  inset:auto;
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  object-position:center;
+}
+@media(max-width:700px){
+  .project-page-banner{height:auto;aspect-ratio:auto;}
+}
+
+/* Experience timeline uses the same scroll-drawn red line as
+   FROM REQUIREMENT TO RELEASE, while retaining the existing layout. */
+.experience-timeline{
+  position:relative;
+  min-width:0;
+}
+.experience-timeline-progress{
+  position:absolute;
+  z-index:1;
+  left:5px;
+  top:0;
+  bottom:0;
+  width:1px;
+  pointer-events:none;
+  overflow:hidden;
+}
+.experience-timeline-progress>span{
+  position:absolute;
+  inset:0;
+  display:block;
+  background:linear-gradient(180deg,#ff6672 0%,var(--red) 55%,#a91d2c 100%);
+  transform-origin:top center;
+  box-shadow:0 0 8px #ef415155;
+}
+.experience-item{
+  position:relative;
+  padding-left:22px;
+}
+.experience-item:before{
+  content:"";
+  position:absolute;
+  z-index:2;
+  left:1px;
+  top:27px;
+  width:8px;
+  height:8px;
+  border:1px solid #9b333d;
+  border-radius:50%;
+  background:#0c0a0a;
+  box-shadow:inset 0 0 0 2px #0c0a0a;
+}
+.experience-item:after{
+  content:"";
+  position:absolute;
+  z-index:3;
+  left:4px;
+  top:30px;
+  width:3px;
+  height:3px;
+  border-radius:50%;
+  background:var(--red);
+  pointer-events:none;
+}
+.experience-trigger{position:relative;z-index:2}
+.experience-detail{position:relative;z-index:2}
+
+
+/* Separate career history, QA training and academic education into
+   clearly defined portfolio sections without changing the site theme. */
+.journey-career-column{min-width:0}
+.journey-subsection+.journey-subsection{margin-top:42px;padding-top:32px;border-top:1px solid var(--line)}
+.journey-subsection-heading{margin-bottom:17px}
+.journey-subsection-heading>.eyebrow{margin:0 0 10px}
+.journey-subsection-heading h3,
+.education-section-heading h3{
+  display:flex;align-items:center;gap:10px;
+  margin:0;font:clamp(22px,2.4vw,31px)/1 var(--display);
+  letter-spacing:.015em;
+}
+.journey-subsection-heading h3 svg,
+.education-section-heading h3 svg{color:var(--red);flex:0 0 auto}
+.journey-subsection-heading h3 span,
+.education-section-heading h3 span{color:var(--red)}
+.journey-subsection-heading>p:last-child,
+.education-section-heading>p{
+  margin:9px 0 0;color:var(--muted);font-size:10px;line-height:1.7;max-width:520px
+}
+.training-list{border-bottom:1px solid var(--line)}
+.education-section{margin-top:54px;padding-top:35px;border-top:1px solid var(--line)}
+.education-section-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:22px}
+.education-section-heading .eyebrow{margin:0 0 10px}
+.education-section-heading>p{text-align:right;max-width:310px}
+.education-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.education-card{
+  min-width:0;padding:22px 23px 19px;
+  border:1px solid var(--line);background:linear-gradient(135deg,#111010 0%,#0b0a0a 100%);
+  transition:border-color .25s,transform .25s
+}
+.education-card:hover{border-color:#713039;transform:translateY(-3px)}
+.education-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.education-index{font:25px/.9 var(--display);color:var(--red)}
+.education-period{font-size:9px;letter-spacing:.12em;color:var(--muted)}
+.education-card h4{margin:0 0 8px;font-size:16px;line-height:1.3}
+.education-card>p{margin:0;color:var(--muted);font-size:10px;line-height:1.7;min-height:34px}
+.education-card-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:13px;border-top:1px solid var(--line)}
+.education-card-meta span{font-size:9px;color:var(--muted)}
+.education-card-meta strong{font-size:10px;color:var(--red);white-space:nowrap}
+@media(max-width:600px){
+  .journey-subsection+.journey-subsection{margin-top:30px;padding-top:25px}
+  .journey-subsection-heading h3,.education-section-heading h3{font-size:24px}
+  .education-section{margin-top:38px;padding-top:27px}
+  .education-section-heading{display:block}
+  .education-section-heading>p{text-align:left;max-width:none}
+  .education-grid{grid-template-columns:1fr;gap:12px}
+  .education-card{padding:19px}
+  .education-card>p{min-height:0}
+}
+
+
+/* Unified project-detail banner frame: match the Playwright banner ratio.
+   All source artwork remains fully visible; differing source ratios receive
+   subtle side letterboxing instead of being cropped. */
+.project-page-banner{
+  position:relative!important;
+  width:100%;
+  height:auto!important;
+  aspect-ratio:2164 / 727!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:hidden;
+  background:#080808;
+}
+.project-page-banner>img{
+  position:absolute!important;
+  inset:0!important;
+  display:block;
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+}
+@media(max-width:700px){
+  .project-page-banner{
+    height:auto!important;
+    aspect-ratio:2164 / 727!important;
+  }
+}
+
+
+/* Project banners: keep one consistent Playwright-sized frame.
+   The full source image remains visible in front; a softly blurred copy
+   fills any extra side space for taller source artwork such as LYMÜV and Dap Me. */
+.project-page-banner{
+  position:relative!important;
+  width:100%;
+  height:auto!important;
+  aspect-ratio:2164 / 727!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:hidden!important;
+  isolation:isolate;
+  background:#080808!important;
+}
+.project-page-banner::before{
+  content:"";
+  position:absolute;
+  z-index:0;
+  inset:-22px;
+  background-image:var(--project-banner-image);
+  background-size:cover;
+  background-position:center;
+  filter:blur(18px) brightness(.48);
+  transform:scale(1.04);
+}
+.project-page-banner>img{
+  position:absolute!important;
+  z-index:1;
+  inset:0!important;
+  display:block;
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+}
+.project-page-banner .project-page-back,
+.project-page-banner .project-image-open{
+  z-index:3;
+}
+
+/* Restore the established three-column footer layout on desktop.
+   Preserve all original footer content, links, and interactions. */
+@media(min-width:821px){
+  .site-footer-rich .footer-grid{
+    grid-template-columns:minmax(0,1fr) minmax(250px,1.05fr) minmax(0,1fr)!important;
+    gap:clamp(22px,3.5vw,58px)!important;
+    align-items:center!important;
+  }
+  .site-footer-rich .footer-brand-block{
+    grid-column:1!important;
+    grid-row:1!important;
+    align-items:flex-start!important;
+    text-align:left!important;
+  }
+  .site-footer-rich .footer-connect{
+    grid-column:2!important;
+    grid-row:1!important;
+    align-items:center!important;
+    text-align:center!important;
+  }
+  .site-footer-rich .footer-commitment{
+    grid-column:3!important;
+    grid-row:1!important;
+    align-items:flex-end!important;
+    text-align:right!important;
+  }
+}
+
+
+/* Project detail banners: one consistent full-bleed frame for every project.
+   Matches the Bunny Books / Playwright banner proportions. */
+.project-page-banner {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 2164 / 727 !important;
+  overflow: hidden !important;
+  background: transparent !important;
+}
+.project-page-banner::before,
+.project-page-banner::after {
+  content: none !important;
+  display: none !important;
+}
+.project-page-banner > img {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+.project-page-banner-shade {
+  display: none !important;
+  background: none !important;
+}
+
+/* All project detail banners share the same frame dimensions. */

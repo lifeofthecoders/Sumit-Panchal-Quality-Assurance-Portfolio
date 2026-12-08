@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Search, X } from 'lucide-react';
-import { certifications } from '../data/portfolio';
+import { orderedCertifications } from '../data/portfolio';
 import { useMotionEnabled } from '../motion';
 
-const categories = ['ALL', 'QUALITY ASSURANCE', 'TECHNICAL SKILLS', 'ACHIEVEMENTS'];
+const categories = ['ALL', 'MANUAL QA', 'AUTOMATION QA', 'SOFTWARE TESTING', 'TECHNICAL SKILLS', 'ACHIEVEMENTS'];
 
 export default function CertificateGallery() {
   const motionOn = useMotionEnabled();
@@ -12,7 +12,7 @@ export default function CertificateGallery() {
   const [query, setQuery] = useState('');
   const [selectedIndex, setSelectedIndex] = useState(-1);
 
-  const filtered = useMemo(() => certifications.filter((item) => {
+  const filtered = useMemo(() => orderedCertifications.filter((item) => {
     const categoryMatches = category === 'ALL' || item.category === category;
     const text = `${item.name} ${item.issuer} ${item.date} ${item.category}`.toLowerCase();
     return categoryMatches && text.includes(query.trim().toLowerCase());
@@ -41,12 +41,19 @@ export default function CertificateGallery() {
   return (
     <section className="credentials-section" id="credentials" aria-labelledby="credentials-heading">
       <div className="credentials-heading">
-        <div><p className="eyebrow">05 / LEARNING & CREDENTIALS</p><h3 id="credentials-heading">A RECORD OF <span>CONTINUOUS LEARNING.</span></h3><p>{certifications.length} certificates and learning records supplied for this portfolio.</p></div>
-        <span className="credentials-count">{String(certifications.length).padStart(2, '0')} <small>CREDENTIALS</small></span>
+        <div>
+          <p className="eyebrow">05 / LEARNING & CREDENTIALS</p>
+          <h3 id="credentials-heading">
+            A RECORD OF <span>CONTINUOUS LEARNING.</span>
+          </h3>
+          <p>
+            {orderedCertifications.length} certificates and learning records supplied for this portfolio.
+          </p>
+        </div>
       </div>
       <div className="credentials-toolbar">
         <div className="credential-filters" role="group" aria-label="Filter certificates">
-          {categories.map((item) => <button type="button" key={item} className={category === item ? 'active' : ''} onClick={() => { setCategory(item); setSelectedIndex(-1); }}>{item === 'ALL' ? 'ALL' : item.replace('QUALITY ASSURANCE', 'QA')}</button>)}
+          {categories.map((item) => <button type="button" key={item} className={category === item ? 'active' : ''} onClick={() => { setCategory(item); setSelectedIndex(-1); }}>{item}</button>)}
         </div>
         <label className="credential-search"><Search size={14} /><input value={query} onChange={(event) => { setQuery(event.target.value); setSelectedIndex(-1); }} placeholder="Search credentials" aria-label="Search certificates" /></label>
       </div>
